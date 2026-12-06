@@ -39,7 +39,7 @@ const MAX_RSVP_GUESTS = 10;
 
 const backgroundMusic = "/ssstik.io_1787238853044.mp3";
 const googleScriptUrl =
-  "https://script.google.com/macros/s/AKfycbzfd2l-cFjMy7mGEC7fkoPmG3Vl1RzbX9R0fGj5p50rwYMstMPm1xlqkppdiRbfVHBx/exec";
+  "https://script.google.com/macros/s/AKfycbwzJjHkJp6il4FPDNzDGjPiJtrrFvor7CNyWJC3zRfgtjMTTcYl_5rv6DK00qe69YNr/exec";
 
 const publicImagePath = (fileName: string) => `/images/${fileName.replaceAll(" ", "%20")}`;
 const preImagePath = (fileName: string) => `/pre/${fileName.replaceAll(" ", "%20")}`;
