@@ -92,6 +92,9 @@ const TEXT = {
     thankYou: "ස්තූතියි",
     footerLine:
       "සෙනෙහසින් ලියැවෙන අපගේ ජීවිත කතාවේ සුන්දරතම දිනය, ඔබගේ පැමිණීමෙන් තවත් අර්ථවත් වනු ඇතැයි අප විශ්වාස කරමු.",
+    footerLabel: "Thank You",
+    footerLead: "",
+    footerSign: "",
   },
   en: {
     bride: "Jeewangi",
@@ -140,9 +143,12 @@ const TEXT = {
     rsvpError: "Please enter your name and try again.",
     sending: "Sending...",
     send: "Send Response",
-    thankYou: "Thank You",
+    thankYou: "With Love & Gratitude",
     footerLine:
-      "The most beautiful day of our love story will be all the more meaningful with your presence.",
+      "Your presence, love and blessings will make our special day even more unforgettable. We look forward to celebrating this precious moment with you and creating memories to cherish forever.",
+    footerLabel: "",
+    footerLead: "Thank you for being a part of our beautiful beginning.",
+    footerSign: "With love,",
   },
 } as const;
 
@@ -1331,9 +1337,11 @@ export default function WeddingInvitation() {
                 transition={{ duration: 1 }}
                 className="relative mx-auto max-w-xl"
               >
-                <span className="label-latin mb-3 block text-[0.66rem] uppercase tracking-[0.34em] text-[#d8b45f]/80">
-                  Thank You
-                </span>
+                {t.footerLabel && (
+                  <span className="label-latin mb-3 block text-[0.66rem] uppercase tracking-[0.34em] text-[#d8b45f]/80">
+                    {t.footerLabel}
+                  </span>
+                )}
                 <h2 className="font-bold text-[clamp(2.2rem,6vw,3.4rem)] leading-tight bg-gradient-to-b from-[#f3dfa6] via-[#d8b45f] to-[#b98a2f] bg-clip-text text-transparent">
                   {t.thankYou}
                 </h2>
@@ -1343,9 +1351,19 @@ export default function WeddingInvitation() {
                   <div className="h-px w-12 bg-gradient-to-l from-transparent to-[#d8b45f]" />
                 </div>
 
+                {t.footerLead && (
+                  <p className="mx-auto mt-6 max-w-[42ch] text-[1.15rem] md:text-[1.3rem] leading-[1.6] text-[#f3dfa6]">
+                    {t.footerLead}
+                  </p>
+                )}
+
                 <p className="mx-auto mt-6 max-w-[42ch] leading-[1.9] text-[#e9dcc0]/80">
                   {t.footerLine}
                 </p>
+
+                {t.footerSign && (
+                  <p className="mt-8 italic text-[#d8b45f]">{t.footerSign}</p>
+                )}
 
                 <div className="mx-auto mt-10 inline-flex flex-col items-center rounded-[90px_90px_18px_18px] border border-[#d8b45f]/35 bg-[#d8b45f]/[0.06] px-10 pt-8 pb-6">
                   <p className="flex items-center text-[1.6rem] md:text-[2rem] font-bold text-[#f3dfa6] leading-tight">
