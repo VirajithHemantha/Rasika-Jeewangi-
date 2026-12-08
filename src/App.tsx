@@ -177,7 +177,7 @@ function LanguageSwitch({ lang, onChange, className = "" }: { lang: Lang; onChan
 
 const MAX_RSVP_GUESTS = 10;
 
-const backgroundMusic = "/ssstik.io_1787238853044.mp3";
+const backgroundMusic = "/jayamangala-gatha-kanchana-anuradhi.mp3";
 const googleScriptUrl =
   "https://script.google.com/macros/s/AKfycbwzJjHkJp6il4FPDNzDGjPiJtrrFvor7CNyWJC3zRfgtjMTTcYl_5rv6DK00qe69YNr/exec";
 
